@@ -1,0 +1,13 @@
+📦 Project Requirements — Expectation Decider
+
+This file lists all Python libraries needed to run the analysis notebook.
+
+Each library plays a specific role in the probability & statistics workflow.
+
+pandas # Used for data manipulation, tables, filtering, and probability calculations.
+
+numpy # Used for numerical operations and generating realistic dataset values.
+
+matplotlib # Used for creating plots and visualisations required in the analysis.
+
+matplotlib-venn # Used to generate the Venn diagram showing overlap between study hours and attendance.
