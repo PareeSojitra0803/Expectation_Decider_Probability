@@ -21,8 +21,8 @@ smarter academic decisions**.
 
 Modern data science is about transforming raw data into insights.
 
--   📈 How probability models real-world behaviour\
--   🧮 How statistical thinking improves predictions\
+-   📈 How probability models real-world behaviour
+-   🧮 How statistical thinking improves predictions
 -   🎓 How academic performance can be analysed scientifically
 
 ------------------------------------------------------------------------
@@ -78,7 +78,7 @@ Modern data science is about transforming raw data into insights.
 
 ## 📁 Project Structure
 
-    Expectation_Decider_Probability/
+    Expectation_Decider_Probability
     │
     ├── expectation_decider_dataset.csv
     ├── Expectation_Decider.ipynb
